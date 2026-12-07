@@ -1,0 +1,113 @@
+{
+  "users": {
+    "asadbek": {
+      "username": "asadbek",
+      "password": "$2a$10$V//YNFb6haKQsJGPooFq6OsAt7r5NQnY5FEgQbynedMwfrZijVfJy",
+      "coins": 749,
+      "inventory": {
+        "wood": 2,
+        "stone": 0,
+        "food": 0,
+        "water": 0,
+        "axe": 1,
+        "canteen": 1,
+        "jacket": 0
+      },
+      "stats": {
+        "health": 100,
+        "hunger": 100,
+        "thirst": 100,
+        "stamina": 100
+      },
+      "level": 1,
+      "xp": 4
+    }
+  },
+  "structures": [],
+  "transactions": [
+    {
+      "user": "asadbek",
+      "type": "admin_adjustment",
+      "amount": 100,
+      "at": 1793897222093
+    },
+    {
+      "user": "asadbek",
+      "type": "admin_adjustment",
+      "amount": 100,
+      "at": 1793897222317
+    },
+    {
+      "user": "asadbek",
+      "type": "admin_adjustment",
+      "amount": 100,
+      "at": 1793897222812
+    },
+    {
+      "user": "asadbek",
+      "type": "admin_adjustment",
+      "amount": 100,
+      "at": 1793897223119
+    },
+    {
+      "user": "asadbek",
+      "type": "admin_adjustment",
+      "amount": 100,
+      "at": 1793897223627
+    },
+    {
+      "user": "asadbek",
+      "type": "admin_adjustment",
+      "amount": 100,
+      "at": 1793897223857
+    },
+    {
+      "user": "asadbek",
+      "type": "admin_adjustment",
+      "amount": 100,
+      "at": 1793897224240
+    },
+    {
+      "user": "asadbek",
+      "type": "buy",
+      "item": "Suv idishi",
+      "amount": 20,
+      "at": 1793897305021
+    },
+    {
+      "user": "asadbek",
+      "type": "buy",
+      "item": "Bolta",
+      "amount": 35,
+      "at": 1793897311790
+    }
+  ],
+  "bans": [],
+  "notice": "diqqat elon bu uyinda faqat ishlab pul topiladi",
+  "shop": [
+    {
+      "id": "axe",
+      "name": "Bolta",
+      "price": 35,
+      "description": "Yog‘och yig‘ish uchun asbob"
+    },
+    {
+      "id": "canteen",
+      "name": "Suv idishi",
+      "price": 20,
+      "description": "Suv zaxirasini to‘ldirish"
+    },
+    {
+      "id": "jacket",
+      "name": "Sayohatchi kurtkasi",
+      "price": 80,
+      "description": "Issiq kiyim"
+    },
+    {
+      "id": "woodpack",
+      "name": "Yog‘och to‘plami",
+      "price": 15,
+      "description": "5 dona yog‘och"
+    }
+  ]
+}
